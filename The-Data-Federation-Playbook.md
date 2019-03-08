@@ -1,3 +1,5 @@
+_The following was originally published as part of the [Data Federation Framework](https://github.com/18F/data-federation-project/master/DataFederationFramework.md) from Phase 1 of this project._
+
 # The Data Federation Playbook
 
 The following nine plays are drawn from our interviews with successful federated data efforts. They are intended to provide highlights of what project teams recall as being essential to the success of their project. It's unlikely that any effort will be able to execute on all plays, but if you are undertaking a new federated data effort, it will greatly improve your chance of success if you have a few of these plays in motion.
