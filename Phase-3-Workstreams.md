@@ -1,17 +1,15 @@
-# Workstream 1: Use cases
+# Workstream 1: Case studies
 
-## We need to engage with more use cases to make Phase 3 of this project a success. 
+## We want to learn from and document case studies of federated data efforts. 
 
 |Goals  	| Action items  	|
 |---	|---	|
-|Create a framework for evaluating federated data effort use cases   	|   Learn how the Federal Data Strategy and others are evaluating use cases; Learn how FNS thinks about the impact of implementing the data validation service and the biggest blockers they have encountered	|
-|   Actively work with at least one use case	|   Focus on finding a use case that could utilize the data ingest tool; Consider opportunities to build out aggregation or web UI features|
+|Create a framework for evaluating federated data effort case studies   	|   Learn how the Federal Data Strategy and others are evaluating use cases; Learn how FNS thinks about the impact of implementing the data validation service and the biggest blockers they have encountered	|
 |   Tee up use cases for future engagement	|   Interview other use cases systematically	|
 |   Share our framework and findings	|   Publish and present our framework	|
 
 ### Assumptions:
 * We don’t yet have a clear way to evaluate/categorize different use cases
-* We are agnostic as to whether the next use case we engage with should be focused on the same or different challenges than those faced at FNS
 * We do not have a strong sense of what tools/resources would be most valuable
 * We don’t have enough information from the use cases we’ve contacted to decide which to engage with
 * We don’t have a clear ask of other use cases
