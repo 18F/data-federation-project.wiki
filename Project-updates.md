@@ -1,14 +1,11 @@
-We post updates here on a bi-weekly basis. 
-
-# Latest update
-## 10/11/2019 — Phase 4 launched!
-
-
-
-# Past updates
+We post updates here on a roughly bi-weekly basis. 
 
 ### Phase 4
-* 10/11/2019
+* [12/23/19](https://github.com/18F/data-federation-project/blob/master/updates/update-12232019.md)
+* [12/9/2019](https://github.com/18F/data-federation-project/blob/master/updates/update-12092019.md)
+* [11/18/2019](https://github.com/18F/data-federation-project/blob/master/updates/update-11182019.md)
+* [11/5/2019](https://github.com/18F/data-federation-project/blob/master/updates/update-11052019.md)
+* [10/21/2019](https://github.com/18F/data-federation-project/blob/master/updates/update-10212019.md)
 
 ### Phase 3
 
